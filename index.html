@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <title>Coches Enojados / Grumpy Racers — 100% Sin Anuncios</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 48px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top, #1b2436 0%, #0b0f18 65%);
+      color: #f1f5ff;
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 22px;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      color: #fde047;
+      font-size: 1.15rem;
+    }
+    .brand img { width: 36px; height: 36px; border-radius: 8px; }
+    .lang-bar { display: flex; gap: 6px; }
+    button {
+      background: #2563eb;
+      color: #fff;
+      border: 0;
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button.inactive { background: #334155; }
+    .hero {
+      background: #131926;
+      border: 3px solid #f97316;
+      border-radius: 22px;
+      padding: 34px 28px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      background: #14532d;
+      color: #86efac;
+      border: 1px solid #22c55e;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      margin: 0 0 10px;
+      color: #fde047;
+      text-shadow: 0 4px 0 #9a3412;
+    }
+    .lead {
+      max-width: 640px;
+      margin: 0 auto 24px;
+      font-size: 1.1rem;
+      color: #cbd5e1;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 13px 22px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 800;
+      color: #fff;
+    }
+    .btn-primary {
+      background: #16a34a;
+      box-shadow: 0 4px 0 #14532d;
+    }
+    .btn-soon {
+      background: #1e293b;
+      border: 1px solid #475569;
+      color: #cbd5e1;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-top: 22px;
+    }
+    .card {
+      background: #131926;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .card h3 {
+      margin: 0 0 6px;
+      color: #fb923c;
+      font-size: 1.05rem;
+    }
+    .card p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 0.94rem;
+    }
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      color: #94a3b8;
+      font-size: 0.92rem;
+    }
+    footer a { color: #38bdf8; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="icon.svg" alt="Coches Enojados icon" />
+        <span id="brand-title">Coches Enojados</span>
+      </div>
+      <div class="lang-bar">
+        <button id="btn-es" onclick="setLang('es')">ES</button>
+        <button id="btn-en" class="inactive" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <section id="sec-es">
+      <div class="hero">
+        <span class="badge">🛡 100% Sin Anuncios · Niños 4–12 · Funciona Offline</span>
+        <h1>Coches Enojados</h1>
+        <p class="lead">Apunta, estira la resortera y estaciona coches de juguete con la fuerza exacta. Prueba el Mundo 1 gratis y desbloquea los 39 niveles y minijuegos para siempre con un solo pago de $2.99 USD.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://benagpa.itch.io/coches-enojados" target="_blank" rel="noopener">▶ Jugar Demo Gratis (Web / itch.io)</a>
+          <span class="btn btn-soon">Google Play — Próximamente</span>
+          <span class="btn btn-soon">App Store — Próximamente</span>
+          <span class="btn btn-soon">Steam — Próximamente</span>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>🏁 5 Mundos · 39 Niveles</h3>
+          <p>Desde curvas fáciles y rampas aéreas hasta muros dobles, turbos, nitros y cajas rompibles.</p>
+        </div>
+        <div class="card">
+          <h3>🚗 4 Coches con Poderes</h3>
+          <p>Furia Roja, Rayo Azul, Triturador Dorado y el desbloqueable Saltarín Verde.</p>
+        </div>
+        <div class="card">
+          <h3>🎮 5 Bonus Arcade</h3>
+          <p>Pinball Turbo, Freno Extremo, Demolición, Salto Verde y el Desfile de Campeones.</p>
+        </div>
+        <div class="card">
+          <h3>🏆 Récords Seguros</h3>
+          <p>Top 10 global con apodos aleatorios seguros (sin texto libre, sin cuentas y sin datos personales).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sec-en" class="hidden">
+      <div class="hero">
+        <span class="badge">🛡 100% Ad-Free · Ages 4–12 · Works Offline</span>
+        <h1>Grumpy Racers</h1>
+        <p class="lead">Pull back the slingshot, aim your line, and park toy racers with exact power. Try World 1 free and unlock all 39 levels and bonus minigames forever for a single $2.99 USD purchase.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://benagpa.itch.io/coches-enojados" target="_blank" rel="noopener">▶ Play Free Web Demo (itch.io)</a>
+          <span class="btn btn-soon">Google Play — Coming Soon</span>
+          <span class="btn btn-soon">App Store — Coming Soon</span>
+          <span class="btn btn-soon">Steam — Coming Soon</span>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>🏁 5 Worlds · 39 Levels</h3>
+          <p>From gentle curves and jump ramps to double walls, boost pads, nitro, and breakable crates.</p>
+        </div>
+        <div class="card">
+          <h3>🚗 4 Cars with Powers</h3>
+          <p>Red Fury, Blue Bolt, Gold Crusher, and the unlockable Green Hopper.</p>
+        </div>
+        <div class="card">
+          <h3>🎮 5 Arcade Bonuses</h3>
+          <p>Turbo Pinball, Brake Rush, Crate Smash, Hopper Run, and the Champions Parade.</p>
+        </div>
+        <div class="card">
+          <h3>🏆 Kid-Safe High Scores</h3>
+          <p>Global Top 10 with pre-approved random nicknames — no free text, no accounts, zero personal data.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        <a href="privacy.html">Política de Privacidad / Privacy Policy</a> ·
+        <a href="mailto:jb.aguillon@gmail.com">jb.aguillon@gmail.com</a>
+      </p>
+      <p>© 2026 Benjamin Aguillon · Coches Enojados / Grumpy Racers</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isEs = lang === 'es';
+      document.getElementById('sec-es').classList.toggle('hidden', !isEs);
+      document.getElementById('sec-en').classList.toggle('hidden', isEs);
+      document.getElementById('btn-es').classList.toggle('inactive', !isEs);
+      document.getElementById('btn-en').classList.toggle('inactive', isEs);
+      document.getElementById('brand-title').textContent = isEs ? 'Coches Enojados' : 'Grumpy Racers';
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('en')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
